@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Consulte o catálogo de tecidos para cortinas sob medida da Elenir Vaz.">
-    <title>Catálogo de Tecidos | Elenir Vaz</title>
+    <meta name="description" content="Consulte o catálogo de tecidos para cortinas sob medida da Elaine Barros.">
+    <title>Catálogo de Tecidos | Elaine Barros</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="navbar">
-        <a class="logo" href="index.html" aria-label="Elenir Vaz - página inicial">
-            <span class="logo-nome">Elenir Vaz</span>
-            <span class="logo-subtitulo">Cortinas e Persianas</span>
+        <a class="logo" href="index.html" aria-label="Elaine Barros - página inicial">
+            <span class="logo-nome">Elaine Barros</span>
+            <span class="logo-subtitulo">Cortinas</span>
         </a>
         <a class="btn-contato" href="principais-modelos-de-cortina.html">Voltar aos modelos</a>
     </header>
 
     <main class="catalogo-tecidos-main">
         <section class="pagina-interna-cabecalho">
-            <p class="pagina-interna-sobretitulo">Elenir Vaz · Cortinas sob medida</p>
+            <p class="pagina-interna-sobretitulo">Elaine Barros · Cortinas sob medida</p>
             <h1>Catálogo de Tecidos</h1>
             <p id="catalogo-intro">Conheça as opções de tecidos disponíveis para sua cortina.</p>
         </section>
@@ -36,8 +36,8 @@
 
     <footer>
         <p class="aviso-cores-tecidos">As cores dos tecidos podem apresentar variações conforme a tela ou a iluminação. Para conferir a tonalidade real, consulte a amostra física.</p>
-        <p>&copy; 2026 Elenir Vaz - Cortinas e Persianas. Todos os direitos reservados.</p>
-        <p>Maringá e região · (44) 98801-2200</p>
+        <p>&copy; 2026 Elaine Barros Cortinas. Todos os direitos reservados.</p>
+        <p>São Paulo e região · (00) 0000-0000</p>
     </footer>
     <script>
         const tecidos = [
@@ -125,7 +125,7 @@
             botao.rel = 'noopener';
             const tipoCortina = modelo ? `cortina ${modelo.toLocaleLowerCase('pt-BR')}` : 'cortina';
             const mensagem = `Olá! Quero uma ${tipoCortina} de tecido ${nome}.`;
-            botao.href = `https://wa.me/5544988012200?text=${encodeURIComponent(mensagem)}`;
+            botao.href = `https://wa.me/00000000000?text=${encodeURIComponent(mensagem)}`;
 
             card.append(foto, titulo, botao);
             grids[categoria].append(card);
