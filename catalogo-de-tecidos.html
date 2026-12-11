@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulte o catálogo de tecidos para cortinas sob medida da Elenir Vaz.">
+    <title>Catálogo de Tecidos | Elenir Vaz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="index.html" aria-label="Elenir Vaz - página inicial">
+            <span class="logo-nome">Elenir Vaz</span>
+            <span class="logo-subtitulo">Cortinas e Persianas</span>
+        </a>
+        <a class="btn-contato" href="principais-modelos-de-cortina.html">Voltar aos modelos</a>
+    </header>
+
+    <main class="catalogo-tecidos-main">
+        <section class="pagina-interna-cabecalho">
+            <p class="pagina-interna-sobretitulo">Elenir Vaz · Cortinas sob medida</p>
+            <h1>Catálogo de Tecidos</h1>
+            <p id="catalogo-intro">Conheça as opções de tecidos disponíveis para sua cortina.</p>
+        </section>
+        <section class="catalogo-tecidos-conteudo">
+            <section class="catalogo-categoria" aria-labelledby="tecidos-titulo">
+                <h2 id="tecidos-titulo">Tecidos</h2>
+                <div class="tecidos-grid" id="tecidos-grid" aria-live="polite"></div>
+            </section>
+            <section class="catalogo-categoria" aria-labelledby="alto-padrao-titulo">
+                <h2 id="alto-padrao-titulo">Tecidos de Alto Padrão</h2>
+                <div class="tecidos-grid" id="tecidos-alto-padrao-grid" aria-live="polite"></div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p class="aviso-cores-tecidos">As cores dos tecidos podem apresentar variações conforme a tela ou a iluminação. Para conferir a tonalidade real, consulte a amostra física.</p>
+        <p>&copy; 2026 Elenir Vaz - Cortinas e Persianas. Todos os direitos reservados.</p>
+        <p>Maringá e região · (44) 98801-2200</p>
+    </footer>
+    <script>
+        const tecidos = [
+            ['Forro Oxford Cor 01', 'tecido-12.jpeg', 'tecidos'],
+            ['Forro Oxford Cor 02', 'tecido-13.jpeg', 'tecidos'],
+            ['Forro Oxford Cor 03', 'tecido-14.jpeg', 'tecidos'],
+            ['Rústico Flamê Cor 01', 'tecido-33.jpeg', 'tecidos'],
+            ['Rústico Flamê Cor 02', 'tecido-34.jpeg', 'tecidos'],
+            ['Rústico Flamê Cor 03', 'tecido-35.jpeg', 'tecidos'],
+            ['Rústico Flamê Cor 04', 'tecido-36.jpeg', 'tecidos'],
+            ['Rústico Flamê Natural Cor Única', 'tecido-19.jpeg', 'tecidos'],
+            ['Rústico Flamê Prime Cor 01', 'tecido-37.jpeg', 'tecidos'],
+            ['Rústico Flamê Prime Cor 02', 'tecido-38.jpeg', 'tecidos'],
+            ['Rústico Flamê Prime Cor 03', 'tecido-39.jpeg', 'tecidos'],
+            ['Rústico Sintético Cor 01', 'tecido-01.jpeg', 'tecidos'],
+            ['Rústico Sintético Cor 02', 'tecido-02.jpeg', 'tecidos'],
+            ['Rústico Sintético Cor 03', 'tecido-03.jpeg', 'tecidos'],
+            ['Rústico Sintético Cor 04', 'tecido-04.jpeg', 'tecidos'],
+            ['Rústico Sintético Cor 05', 'tecido-05.jpeg', 'tecidos'],
+            ['Forro Gabardine Cor 01', 'tecido-10.jpeg', 'alto-padrao'],
+            ['Forro Gabardine Cor 02', 'tecido-11.jpeg', 'alto-padrao'],
+            ['Jacquard Paris Cor Única', 'tecido-20.jpeg', 'alto-padrao'],
+            ['Linho Cannes Cor Única', 'tecido-26.jpeg', 'alto-padrao'],
+            ['Linho Carrara Cor 01', 'tecido-27.jpeg', 'alto-padrao'],
+            ['Linho Carrara Cor 02', 'tecido-28.jpeg', 'alto-padrao'],
+            ['Linho Istambul Cor 01', 'tecido-29.jpeg', 'alto-padrao'],
+            ['Linho Istambul Cor 02', 'tecido-30.jpeg', 'alto-padrao'],
+            ['Linho Istambul Cor 03', 'tecido-31.jpeg', 'alto-padrao'],
+            ['Linho Istambul Cor 04', 'tecido-32.jpeg', 'alto-padrao'],
+            ['Tela Rústica Cor 01', 'tecido-06.jpeg', 'alto-padrao'],
+            ['Tela Rústica Cor 02', 'tecido-07.jpeg', 'alto-padrao'],
+            ['Tela Rústica Cor 03', 'tecido-08.jpeg', 'alto-padrao'],
+            ['Tela Rústica Cor 04', 'tecido-09.jpeg', 'alto-padrao'],
+            ['Tricô Ceará Cor 01', 'tecido-15.jpeg', 'alto-padrao'],
+            ['Tricô Ceará Cor 02', 'tecido-16.jpeg', 'alto-padrao'],
+            ['Tricô Ceará Cor 03', 'tecido-17.jpeg', 'alto-padrao'],
+            ['Tricô Ceará Cor 04', 'tecido-18.jpeg', 'alto-padrao'],
+            ['Voil Bogotá Cor 01', 'tecido-48.jpeg', 'alto-padrao'],
+            ['Voil Bogotá Cor 02', 'tecido-49.jpeg', 'alto-padrao'],
+            ['Voil Cristal Branco', 'tecido-53.jpeg', 'alto-padrao'],
+            ['Voil Cristal Pérola', 'tecido-54.jpeg', 'alto-padrao'],
+            ['Voil Dallas Branco', 'tecido-50.jpeg', 'alto-padrao'],
+            ['Voil Dallas Pérola', 'tecido-52.jpeg', 'alto-padrao'],
+            ['Voil Dallas Prata', 'tecido-51.jpeg', 'alto-padrao'],
+            ['Voil La Paz Cor Única', 'tecido-21.jpeg', 'alto-padrao'],
+            ['Voil Matisse Cor 01', 'tecido-22.jpeg', 'alto-padrao'],
+            ['Voil Matisse Cor 02', 'tecido-23.jpeg', 'alto-padrao'],
+            ['Voil Matisse Cor 03', 'tecido-24.jpeg', 'alto-padrao'],
+            ['Voil Matisse Cor 04', 'tecido-25.jpeg', 'alto-padrao'],
+            ['Voil Selvagem Branco', 'tecido-42.jpeg', 'alto-padrao'],
+            ['Voil Selvagem Pérola', 'tecido-43.jpeg', 'alto-padrao'],
+            ['Voil Super Branco', 'tecido-44.jpeg', 'alto-padrao'],
+            ['Voil Super Pérola', 'tecido-45.jpeg', 'alto-padrao'],
+            ['Voil Suiço Branco', 'tecido-40.jpeg', 'alto-padrao'],
+            ['Voil Suiço Pérola', 'tecido-41.jpeg', 'alto-padrao'],
+            ['Voil Vermont Cor 01', 'tecido-46.jpeg', 'alto-padrao'],
+            ['Voil Vermont Cor 02', 'tecido-47.jpeg', 'alto-padrao']
+        ];
+        const params = new URLSearchParams(window.location.search);
+        const modelo = params.get('modelo');
+        const intro = document.getElementById('catalogo-intro');
+        const grids = {
+            tecidos: document.getElementById('tecidos-grid'),
+            'alto-padrao': document.getElementById('tecidos-alto-padrao-grid')
+        };
+
+        if (modelo) intro.textContent = `Escolha um tecido para sua cortina ${modelo}.`;
+
+        tecidos.forEach(([nome, imagem, categoria]) => {
+            const card = document.createElement('article');
+            card.className = 'tecido-card';
+
+            const foto = document.createElement('img');
+            foto.src = `tecidos/${imagem}`;
+            foto.alt = `Amostra do tecido ${nome}`;
+            foto.loading = 'lazy';
+
+            const titulo = document.createElement('h2');
+            titulo.textContent = nome;
+
+            const botao = document.createElement('a');
+            botao.className = 'btn-tecido-whatsapp';
+            botao.textContent = 'Quero este tecido';
+            botao.target = '_blank';
+            botao.rel = 'noopener';
+            const tipoCortina = modelo ? `cortina ${modelo.toLocaleLowerCase('pt-BR')}` : 'cortina';
+            const mensagem = `Olá! Quero uma ${tipoCortina} de tecido ${nome}.`;
+            botao.href = `https://wa.me/5544988012200?text=${encodeURIComponent(mensagem)}`;
+
+            card.append(foto, titulo, botao);
+            grids[categoria].append(card);
+        });
+    </script>
+</body>
+</html>
