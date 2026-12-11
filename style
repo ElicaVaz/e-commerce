@@ -1,0 +1,828 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fbfaf7;
+    color: #2c2a27;
+    line-height: 1.6;
+}
+
+/* Menu Superior */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #705e3b;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.logo-nome {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.logo-subtitulo {
+    margin-top: 5px;
+    color: #8a857c;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #705e3b;
+    cursor: pointer;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 25px;
+    font-weight: 500;
+}
+
+.btn-contato {
+    background-color: #705e3b;
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+/* Efeito ativado pelo JS quando o usuário rola a página */
+.navbar.scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px 8%;
+    transition: all 0.3s ease;
+}
+
+/* Bloco de Texto Principal (Hero) */
+.hero {
+    background-color: #ffffff;
+    padding: 80px 8% 70px;
+    text-align: center;
+    border-bottom: 1px solid #f0ede6;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #705e3b;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    font-size: 22px;
+    color: #8a857c;
+    font-weight: 400;
+    max-width: 760px;
+    margin: 0 auto 30px;
+}
+
+.btn-whatsapp-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 58px;
+    padding: 15px 28px;
+    border-radius: 9px;
+    background: #25d366;
+    box-shadow: 0 8px 18px rgba(37, 211, 102, 0.24);
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-whatsapp-cta:hover,
+.btn-whatsapp-cta:focus-visible {
+    background: #1fb85a;
+    box-shadow: 0 10px 22px rgba(37, 211, 102, 0.34);
+    transform: translateY(-2px);
+}
+
+/* Como funciona */
+.como-funciona-section {
+    padding: 65px 8%;
+    background: #fbfaf7;
+}
+
+.como-funciona-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.como-funciona-container > h2 {
+    color: #705e3b;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.passos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    text-align: left;
+}
+
+.passo-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 25px 22px;
+    background: #ffffff;
+    border: 1px solid #eee9e1;
+    border-radius: 12px;
+}
+
+.passo-numero {
+    display: inline-flex;
+    flex: 0 0 42px;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #705e3b;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.passo-item h3 {
+    color: #705e3b;
+    font-size: 19px;
+    margin: 2px 0 8px;
+}
+
+.passo-item p {
+    color: #5c5852;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+/* Nossos Projetos */
+.projetos-section {
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.projetos-orcamento {
+    padding: 36px 8% 0;
+    text-align: center;
+}
+
+.projetos-orcamento .btn-whatsapp-cta {
+    max-width: 680px;
+}
+
+.projetos-cabecalho {
+    padding: 0 8%;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.projetos-cabecalho h2 {
+    color: #705e3b;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.projetos-cabecalho p {
+    color: #5c5852;
+    font-size: 17px;
+}
+
+.projetos-carrossel {
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
+
+.projetos-faixa {
+    display: flex;
+    width: max-content;
+    animation: projetos-rolagem 42s linear infinite;
+}
+
+.projetos-carrossel:hover .projetos-faixa {
+    animation-play-state: paused;
+}
+
+.projetos-grupo {
+    display: flex;
+    gap: 20px;
+    padding-right: 20px;
+}
+
+.projeto-item {
+    position: relative;
+    width: 310px;
+    height: 250px;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #eee;
+}
+
+.projeto-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.projeto-item:hover img { transform: scale(1.06); }
+
+.projeto-item figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 38px 18px 15px;
+    background: linear-gradient(transparent, rgba(30, 29, 27, 0.82));
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+@keyframes projetos-rolagem {
+    to { transform: translateX(-50%); }
+}
+
+/* Área do Card */
+.produtos-section {
+    padding: 60px 8%;
+}
+
+.produtos-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.produto-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eeebe3;
+}
+
+.card-imagem {
+    height: 300px;
+    overflow: hidden;
+}
+
+.card-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.produto-card:hover .card-imagem img {
+    transform: scale(1.05);
+}
+
+.card-conteudo {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-conteudo h3 {
+    font-size: 24px;
+    color: #705e3b;
+    margin-bottom: 15px;
+}
+
+.card-conteudo p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.btn-ver-modelos {
+    display: block;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: inherit;
+    text-align: center;
+    background-color: #705e3b;
+    color: #fff;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: auto;
+    transition: background-color 0.2s;
+}
+
+.btn-ver-modelos:hover {
+    background-color: #594a2e;
+}
+
+/* Páginas Internas de Modelos */
+.produtos-interna {
+    padding: 60px 8%;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.produtos-interna h1 {
+    color: #705e3b;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitulo-interna {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.modelos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.modelo-item {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 4px solid #705e3b;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.modelo-item h3 {
+    color: #2c2a27;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.modelo-item p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Páginas de modelos de cortina e catálogo */
+.pagina-interna-cabecalho {
+    padding: 74px 8% 42px;
+    text-align: center;
+}
+
+.pagina-interna-sobretitulo {
+    margin-bottom: 8px;
+    color: #8a857c;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.pagina-interna-cabecalho h1 {
+    margin-bottom: 12px;
+    color: #705e3b;
+    font-size: 40px;
+}
+
+.pagina-interna-cabecalho > p:last-child {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #5c5852;
+    font-size: 17px;
+}
+
+.modelos-cortina-section {
+    padding: 12px 8% 80px;
+}
+
+.modelos-cortina-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.modelo-cortina-card {
+    display: flex;
+    min-height: 250px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    border: 1px solid #eeebe3;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.045);
+}
+
+.modelo-cortina-imagem {
+    display: block;
+    width: calc(100% + 60px);
+    height: 270px;
+    margin: -30px -30px 22px;
+    background: #f1eee8;
+    object-fit: contain;
+}
+
+.modelo-cortina-numero {
+    color: #a69a80;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.modelo-cortina-card h2 {
+    margin: 10px 0 8px;
+    color: #705e3b;
+    font-size: 25px;
+}
+
+.modelo-cortina-card p {
+    flex-grow: 1;
+    margin-bottom: 24px;
+    color: #5c5852;
+}
+
+.modelo-cortina-card .btn-ver-modelos {
+    text-decoration: none;
+}
+
+.catalogo-tecidos-main { min-height: calc(100vh - 150px); }
+
+.catalogo-tecidos-conteudo {
+    padding: 12px 8% 80px;
+}
+
+.catalogo-categoria + .catalogo-categoria { margin-top: 64px; }
+
+.catalogo-categoria > h2 {
+    max-width: 1200px;
+    margin: 0 auto 24px;
+    color: #705e3b;
+    font-size: 30px;
+}
+
+.tecidos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tecido-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #eeebe3;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+}
+
+.tecido-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #f1eee8;
+    object-fit: cover;
+}
+
+.tecido-card h2 {
+    flex-grow: 1;
+    padding: 16px 16px 12px;
+    color: #705e3b;
+    font-size: 17px;
+}
+
+.btn-tecido-whatsapp {
+    display: block;
+    margin: 0 16px 16px;
+    padding: 12px 14px;
+    border-radius: 7px;
+    background: #25d366;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-tecido-whatsapp:hover,
+.btn-tecido-whatsapp:focus-visible {
+    background: #1fb85a;
+    transform: translateY(-1px);
+}
+
+.catalogo-tecidos-mensagem {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 36px;
+    border: 1px solid #eeebe3;
+    border-radius: 14px;
+    background: #fff;
+    text-align: center;
+}
+
+.catalogo-tecidos-icone {
+    color: #a18c63;
+    font-size: 30px;
+}
+
+.catalogo-tecidos-mensagem h2 {
+    margin: 12px 0;
+    color: #705e3b;
+}
+
+.catalogo-tecidos-mensagem p {
+    max-width: 590px;
+    margin: 0 auto 26px;
+    color: #5c5852;
+}
+
+.catalogo-tecidos-mensagem .btn-whatsapp-cta { max-width: 100%; }
+
+/* Botão do WhatsApp */
+.btn-whatsapp-produto {
+    display: inline-block;
+    width: 100%;
+    background-color: #25d366;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    margin-top: auto;
+}
+
+.btn-whatsapp-produto:hover {
+    background-color: #1ebd56;
+    transform: translateY(-2px);
+}
+
+/* Seção Quem Somos */
+.sobre-section {
+    background-color: #ffffff;
+    padding: 80px 8%;
+    border-top: 1px solid #f0ede6;
+    border-bottom: 1px solid #f0ede6;
+}
+
+.sobre-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sobre-conteudo h2 {
+    font-size: 36px;
+    color: #705e3b;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.sobre-conteudo h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #705e3b;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+.sobre-conteudo p {
+    font-size: 17px;
+    color: #5c5852;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.sobre-diferenciais {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.sobre-diferenciais span {
+    background-color: #fbfaf7;
+    border: 1px solid #eeebe3;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #705e3b;
+}
+
+/* Seção Contato */
+.contato-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contato-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contato-container h2 {
+    color: #705e3b;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.contato-container > p {
+    color: #5c5852;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+.contato-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #eeebe3;
+    border-radius: 10px;
+    color: #2c2a27;
+    text-align: left;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.contato-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contato-icone { font-size: 25px; }
+
+.contato-item strong,
+.contato-item small { display: block; }
+
+.contato-item strong {
+    color: #705e3b;
+    font-size: 16px;
+}
+
+.contato-item small {
+    color: #666;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1e1d1b;
+    color: #a39f98;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    margin-top: 60px;
+}
+
+footer p + p { margin-top: 4px; }
+
+footer .aviso-cores-tecidos {
+    max-width: 760px;
+    margin: 0 auto 14px;
+    color: #d0cbc2;
+    font-size: 13px;
+}
+
+/* Botão flutuante do WhatsApp */
+.whatsapp-flutuante {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 200;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 18px;
+    border-radius: 999px;
+    background-color: #25d366;
+    box-shadow: 0 5px 18px rgba(37, 211, 102, 0.35);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.whatsapp-flutuante:hover {
+    background-color: #1ebd56;
+    transform: translateY(-3px);
+}
+
+.whatsapp-flutuante span { font-size: 19px; }
+
+/* Responsividade Celular */
+@media (max-width: 768px) {
+    .navbar { padding: 10px 8%; }
+    .logo-nome { font-size: 23px; }
+    .logo-subtitulo { font-size: 9px; letter-spacing: 1.1px; }
+    .menu-toggle { display: block; }
+    .navbar nav {
+        display: none; position: absolute; top: 100%; left: 0; width: 100%;
+        background-color: #fff; flex-direction: column; padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .navbar nav.active { display: flex; }
+    .navbar nav a { margin: 12px 0; text-align: center; margin-left: 0; }
+    .hero h1 { font-size: 36px; }
+    .hero-content h2 { font-size: 19px; }
+    .btn-whatsapp-cta { width: 100%; padding: 15px 18px; font-size: 16px; }
+    .como-funciona-section { padding: 48px 8%; }
+    .como-funciona-container > h2 { font-size: 30px; }
+    .passos-grid { grid-template-columns: 1fr; gap: 14px; }
+    .passo-item { padding: 20px; }
+    .projetos-section { padding: 50px 0; }
+    .projetos-cabecalho h2 { font-size: 30px; }
+    .projetos-cabecalho p { font-size: 16px; }
+    .projeto-item { width: 250px; height: 205px; }
+    .projetos-orcamento { padding-top: 30px; }
+    .produtos-container { flex-direction: column; gap: 30px; }
+    .card-imagem { height: 220px; }
+    .sobre-conteudo p { text-align: center; }
+    .sobre-diferenciais { flex-direction: column; gap: 10px; }
+    .contato-section { padding: 60px 8%; }
+    .contato-grid { grid-template-columns: 1fr; }
+    .whatsapp-flutuante { right: 16px; bottom: 16px; padding: 12px 15px; font-size: 14px; }
+    .pagina-interna-cabecalho { padding: 54px 8% 32px; }
+    .pagina-interna-cabecalho h1 { font-size: 32px; }
+    .modelos-cortina-grid { grid-template-columns: 1fr; }
+    .modelos-cortina-section { padding-bottom: 55px; }
+    .modelo-cortina-card { min-height: 220px; padding: 24px; }
+    .modelo-cortina-imagem { width: calc(100% + 48px); height: 250px; margin: -24px -24px 20px; }
+    .catalogo-tecidos-mensagem { padding: 34px 22px; }
+    .catalogo-categoria + .catalogo-categoria { margin-top: 46px; }
+    .catalogo-categoria > h2 { font-size: 26px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projetos-faixa { animation: none; }
+}
